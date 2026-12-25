@@ -8,7 +8,7 @@ If you encounter a problem or issue. Fork this repository then create fixes, ope
 
 ## Installation
 
-To install, head over to our github releases then install the latest version.
+To install, head over to [Github Releases](https://github.com/kilkproduct/Small-Futo-Keyboard/releases/latest) then install the latest version.
 
 ## Privacy
 
