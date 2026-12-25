@@ -4,7 +4,7 @@ This is small futo keyboard. A project aimed to make futo keyboard extremely lig
 
 ## Issues/Problems
 
-**If you encounter a problem or issue. Fork this repository then create fixes, open a pull request and I will review it. I will not be doing issues.
+If you encounter a problem or issue. Fork this repository then create fixes, open a pull request and I will review it. I will not be doing issues.
 
 ## Installation
 
@@ -16,6 +16,6 @@ This is a fork of futo keyboard which does not add any telemetry or tracking.
 
 ## Credits and Licensing
 
-Original Repository: https://github.com/futo-org/android-keyboard
+Original Repository: [Futo Keyboard](https://github.com/futo-org/android-keyboard)
 
 License: This is licensed under the FUTO Source First License 1.1-kb. You can view it [here](https://github.com/kilkproduct/Small-Futo-Keyboard/LICENSE)
