@@ -18,4 +18,4 @@ This is a fork of futo keyboard which does not add any telemetry or tracking.
 
 Original Repository: [Futo Keyboard](https://github.com/futo-org/android-keyboard)
 
-License: This is licensed under the FUTO Source First License 1.1-kb. You can view it [here](https://github.com/kilkproduct/Small-Futo-Keyboard/LICENSE)
+License: This is licensed under the FUTO Source First License 1.1-kb. You can view it [here](https://github.com/kilkproduct/Small-Futo-Keyboard/blob/master/LICENSE)
